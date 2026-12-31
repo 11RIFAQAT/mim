@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027</title>
+
+  <!-- Google Fonts: Editorial Serif, Clean Sans, Natural Handwriting -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons (No Emojis) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background Canvas for Night Sky, Stardust & Champagne Fireworks -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Intro Keepsake Curtain -->
+  <section id="intro-screen" class="intro-screen">
+    <div class="intro-frame">
+      <p id="intro-badge" class="eyebrow-tag">New Year's Eve Keepsake</p>
+      <h1 id="intro-title" class="intro-title">
+        Happy New Year <span id="intro-year" class="champagne-text">2027</span>
+      </h1>
+      <p id="intro-subtitle" class="intro-subtitle">
+        A quiet little pearl of memories, tucked away just for you.
+      </p>
+
+      <!-- Handcrafted Pearlescent Oyster Shell SVG -->
+      <div
+        id="intro-oyster-wrap"
+        class="oyster-stage"
+        role="button"
+        tabindex="0"
+        aria-label="Open your New Year oyster keepsake"
+      >
+        <div class="pearl-aura"></div>
+        <svg class="art-oyster" viewBox="0 0 260 220" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="pearlLux" cx="38%" cy="32%" r="65%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="48%" stop-color="#f8efe6" />
+              <stop offset="85%" stop-color="#e5d0c3" />
+              <stop offset="100%" stop-color="#c9a998" />
+            </radialGradient>
+            <linearGradient id="shellUpper" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f3e9e0" />
+              <stop offset="50%" stop-color="#d8c3b4" />
+              <stop offset="100%" stop-color="#a88979" />
+            </linearGradient>
+            <linearGradient id="shellLower" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#e9dcd2" />
+              <stop offset="100%" stop-color="#8c6f63" />
+            </linearGradient>
+            <linearGradient id="nacreInner" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fffaf5" />
+              <stop offset="55%" stop-color="#f0e2dc" />
+              <stop offset="100%" stop-color="#d7c2be" />
+            </linearGradient>
+          </defs>
+
+          <!-- Soft Ground Shadow -->
+          <ellipse cx="130" cy="192" rx="76" ry="11" fill="rgba(0,0,0,0.35)" />
+
+          <!-- Lower Shell -->
+          <path
+            d="M38 134 C38 176, 222 176, 222 134 C205 114, 55 114, 38 134 Z"
+            fill="url(#shellLower)"
+            stroke="#e9d8c8"
+            stroke-width="1.6"
+          />
+          <path
+            d="M55 135 C75 156, 185 156, 205 135 C180 124, 80 124, 55 135 Z"
+            fill="url(#nacreInner)"
+            opacity="0.9"
+          />
+
+          <!-- Luminous Pearl -->
+          <g class="oyster-pearl">
+            <circle cx="130" cy="122" r="24" fill="url(#pearlLux)" />
+            <ellipse cx="122" cy="113" rx="6.5" ry="3.5" transform="rotate(-28 122 113)" fill="#ffffff" opacity="0.92" />
+            <circle cx="139" cy="129" r="2" fill="#ffffff" opacity="0.65" />
+          </g>
+
+          <!-- Upper Scalloped Shell (Lid) -->
+          <g class="oyster-lid">
+            <path
+              d="M34 130 C26 68, 74 30, 130 30 C186 30, 234 68, 226 130 C196 112, 64 112, 34 130 Z"
+              fill="url(#shellUpper)"
+              stroke="#f4e7da"
+              stroke-width="1.8"
+            />
+            <!-- Delicate Shell Ribs -->
+            <path
+              d="M130 32 L130 112 M100 36 L110 113 M160 36 L150 113 M70 49 L89 116 M190 49 L171 116 M48 72 L68 120 M212 72 L192 120"
+              stroke="#fff8f0"
+              stroke-width="1.3"
+              stroke-linecap="round"
+              opacity="0.48"
+            />
+            <!-- Fine Gold Rim Highlight -->
+            <path
+              d="M40 127 C72 110, 188 110, 220 127"
+              fill="none"
+              stroke="#d4af77"
+              stroke-width="1.5"
+              opacity="0.7"
+            />
+          </g>
+        </svg>
+      </div>
+
+      <button id="open-btn" class="primary-btn">
+        <span id="open-btn-text">Open Keepsake</span>
+        <i class="fa-solid fa-arrow-right-long"></i>
+      </button>
+    </div>
+  </section>
+
+  <!-- Main Editorial Experience -->
+  <main id="main-content" class="main-content hidden">
+    <!-- Dark Starry Night Hero -->
+    <header class="hero-section reveal">
+      <!-- Locked Header Music Play/Pause Button -->
+      <div class="hero-top-bar">
+        <button id="music-toggle" class="music-btn" aria-label="Play or pause New Year music" title="Play / Pause Music">
+          <i class="fa-solid fa-pause music-icon"></i>
+          <span class="music-label">Pause</span>
+        </button>
+      </div>
+
+      <div class="hero-center">
+        <div class="hero-year-line">
+          <span class="hairline"></span>
+          <span id="hero-year-tag" class="year-label">2027</span>
+          <span class="hairline"></span>
+        </div>
+
+        <p id="hero-greeting" class="hero-greeting">To my favorite person,</p>
+        <h1 id="hero-recipient" class="hero-recipient">My Love</h1>
+        <h2 id="hero-headline" class="hero-headline">Happy New Year 2027</h2>
+        <p id="hero-subtext" class="hero-subtext">
+          Here is to another year of quiet mornings, late-night laughter, and every small moment that makes life feel like home.
+        </p>
+
+        <!-- Interactive Pearl Note -->
+        <div class="pearl-note-box">
+          <button id="mascot-btn" class="pearl-trigger" aria-label="Reveal a sweet note">
+            <span class="pearl-dot"></span>
+            <span>Tap for a Pearl Note</span>
+          </button>
+          <blockquote id="quote-bubble" class="quote-line" aria-live="polite">
+            "You are the rarest pearl in my whole world."
+          </blockquote>
+        </div>
+
+        <div class="hero-actions">
+          <button id="firework-btn" class="ghost-btn">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span>Launch Fireworks</span>
+          </button>
+          <a href="#memories" class="ghost-btn">
+            <i class="fa-regular fa-images"></i>
+            <span>View Polaroids</span>
+          </a>
+        </div>
+      </div>
+
+      <a href="#letter" class="scroll-cue" aria-label="Scroll down to letter">
+        <span>Scroll</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </header>
+
+    <!-- Warm Ivory Stationery Section -->
+    <div class="paper-surface">
+      <!-- Love Letter -->
+      <section id="letter" class="section-container reveal">
+        <article class="stationery-card">
+          <div class="wax-seal" aria-hidden="true">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <p class="section-kicker">A Personal Letter</p>
+          <h2 id="letter-title" class="section-title dark">A Note for Midnight</h2>
+          <div class="ornament-divider"><span></span><i class="fa-solid fa-star"></i><span></span></div>
+          <div id="letter-body" class="letter-body"></div>
+          <div class="letter-signoff">
+            <span id="letter-closing">With all my love,</span>
+            <span id="letter-sender" class="handwriting-accent">Yours Always</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Polaroid Scrapbook -->
+      <section id="memories" class="section-container reveal">
+        <div class="section-header">
+          <p class="section-kicker">Captured Moments</p>
+          <h2 class="section-title dark">Our Polaroid Scrapbook</h2>
+          <p class="section-subtitle dark">Click any photograph to view it up close</p>
+          <button id="shuffle-btn" class="subtle-btn">
+            <i class="fa-solid fa-shuffle"></i>
+            <span>Shuffle Prints</span>
+          </button>
+        </div>
+
+        <div id="polaroid-grid" class="polaroid-grid"></div>
+      </section>
+
+      <!-- Editorial Numbered Wishes -->
+      <section id="wishes" class="section-container reveal">
+        <div class="section-header">
+          <p class="section-kicker">Looking Ahead</p>
+          <h2 class="section-title dark">For Us in <span id="wishes-year">2027</span></h2>
+        </div>
+
+        <div id="wishes-grid" class="wishes-list"></div>
+      </section>
+
+      <!-- Final Toast / Celebration -->
+      <section class="section-container final-cta reveal">
+        <div class="toast-card">
+          <h3>To a Beautiful Year Ahead</h3>
+          <p>Raise a glass to midnight and every memory waiting for us.</p>
+          <button id="love-burst-btn" class="primary-btn dark-btn">
+            <i class="fa-solid fa-champagne-glasses"></i>
+            <span>Celebrate Midnight</span>
+          </button>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p id="footer-text">Crafted with love for New Year 2027</p>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Polaroid Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Polaroid photo viewer">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <button id="lightbox-prev" class="lightbox-nav prev" aria-label="Previous photo">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <div class="lightbox-polaroid">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-meta">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <span id="lightbox-date" class="lightbox-date"></span>
+      </div>
+    </div>
+    <button id="lightbox-next" class="lightbox-nav next" aria-label="Next photo">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "year": "2027",
+  "recipientName": "My wifeyy",
+  "senderName": "Farhan Islam Tasin",
+  "intro": {
+    "badge": "New Year's Eve Keepsake",
+    "title": "Happy New Year",
+    "subtitle": "A quiet little pearl of memories, tucked away just for you.",
+    "buttonText": "Open Keepsake"
+  },
+  "hero": {
+    "greeting": "To my favorite person,",
+    "headline": "Happy New Year 2027",
+    "subtext": "Here is to another year of quiet mornings, late-night laughter, and every small moment that makes life feel like home."
+  },
+  "oysterQuotes": [
+    "You are the rarest pearl in my whole world.",
+    "Every ordinary day feels brighter with you in it.",
+    "2027 is going to be our best chapter yet.",
+    "Thank you for being my peace and my favorite adventure.",
+    "No matter how fast time moves, I am always yours."
+  ],
+  "letter": {
+    "title": "A Note for Midnight",
+    "paragraphs": [
+      "❤️ Happy New Year, My Love! ❤️",
+      "As we welcome another beautiful year, I just want to remind you how blessed I am to have you as my wife. You are my happiness, my strength, and the most precious part of my life. May this new year bring us endless love, happiness, good health, and countless beautiful memories together.",
+      "No matter what life brings, I promise to keep loving you, caring for you, and standing beside you. May our love grow stronger with every passing year.",
+      "Happy New Year, My Beautiful Wife! ❤️😘 Forever and always, you and me. 💕"
+    ],
+    "closing": "With all my love,"
+  },
+  "polaroids": [
+    {
+      "image": "1.jpg",
+      "caption": "My favorite smile in the world",
+      "date": "Spring · 2026"
+    },
+    {
+      "image": "2.jpg",
+      "caption": "Laughing until we couldn't breathe",
+      "date": "Summer · 2026"
+    },
+    {
+      "image": "3.jpg",
+      "caption": "Quiet evenings, just us",
+      "date": "Autumn · 2026"
+    },
+    {
+      "image": "4.jpg",
+      "caption": "Here is to a million more in 2027",
+      "date": "Winter · 2026"
+    }
+  ],
+  "wishes": [
+    {
+      "title": "Unplanned Adventures",
+      "text": "New streets to wander, new sunsets to chase, hand in hand."
+    },
+    {
+      "title": "Endless Laughter",
+      "text": "The kind of inside jokes that still make us smile years from now."
+    },
+    {
+      "title": "Slow Mornings",
+      "text": "Warm coffee, quiet rooms, and nowhere else we need to be."
+    },
+    {
+      "title": "Growing Together",
+      "text": "Standing behind each other's biggest dreams through every season."
+    }
+  ],
+  "footerText": "Crafted with love for New Year 2027"
+}
